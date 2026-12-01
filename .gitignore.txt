@@ -1,0 +1,10 @@
+# Visual Studio temporary files
+.vs/
+
+# Compiled build files
+bin/
+obj/
+
+# User-specific settings
+*.user
+*.suo
